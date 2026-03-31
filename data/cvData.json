@@ -1,0 +1,20 @@
+{
+  "cv_Name": "Taniel Alumets",
+  "cv_email": "randomemail@gmail.com",
+  "cv_phone": "+372 123456789",
+  "cv_location": "Tallinn",
+  "cv_keeled": [
+    "Eesti keel - emakeel",
+    "Inglise keel - C1"
+  ],
+
+  "cv_autojuhiload": [
+    "B-kategooria"
+  ],
+  
+  "cv_haridus": [
+    "Keskharidus (... Gümnaasium) 2018-2021",
+    "Kaitsevägi 2021-2022",
+    "Rakenduskõrgharidusõpe - Masinaehitus (Tallinna Tehnikakõrgkool - sessioonõpe) 2023 - ...(läbimisel)"
+  ]
+}

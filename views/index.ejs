@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Taniel Alumets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/7f539c26cb.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <!-- <h1>Taniel Alumets</h1> -->
+            <!-- <h1><span id="fName"></span> <span id="lName"></span></h1> -->
+            <h1><%= cv.cv_Name %></h1>
+
+
+            <div class="image-container">
+                <div class="portrait-image">
+                    <img src="images/1.JPG" alt="portrait">
+
+                </div>
+
+            </div>
+
+            <div class="contact-actions">
+                <i class="fa-solid fa-phone"></i>
+                <!-- <p>+372 123456789</p> -->
+                <!-- <p><span id="phone"></span></p> -->
+                <p><%= cv.cv_phone %></p>
+
+
+                <i class="fa-solid fa-envelope"></i>
+                <!-- <p>taniel.alumets@tktk.ee</p> -->
+                <!-- <p><span id="email"></span></p> -->
+                <p><%= cv.cv_email %></p>
+
+                <i class="fa-solid fa-location-dot"></i>
+                <!-- <p>Rapla, Tallinn</p> -->
+                <!-- <p><span id="location"></span></p> -->
+                <p><%= cv.cv_location %></p>
+
+            </div>
+
+           
+        </header>
+
+        <hr>
+
+        <section class="main">
+            <div class="haridus">
+                <h2 class="main-title">Haridus</h2>
+                <ul class="haridus-list">
+                    <!-- <li>Keskharidus (Rapla Gümnaasium) 2018-2021</li>
+                    <li>Kaitsevägi 2021-2022</li>
+                    <li>Rakenduskõrgharidusõpe - Masinaehitus (Tallinna Tehnikakõrgkool - sessioonõpe) 2023 - ...(läbimisel)</li>     -->
+                    <!-- <ul id="haridus"></ul> -->
+
+                    <% cv.cv_haridus.forEach( haridus => { %>
+                        <li><%= haridus %></li>
+
+                    <% }) %>
+
+                </ul>
+
+            </div>
+
+            <div class="keeled">
+                <h2 class="main-title">Keeled</h2>
+                <ul class="keeled-list">
+                    <!-- <li>Eesti keel - emakeel</li>
+                    <li>Inglise keel - C1</li> -->
+                    <!-- <ul id="keeled"> -->
+
+                        <% cv.cv_keeled.forEach( keeled => { %>
+                            <li><%= keeled %></li>
+
+                        <% }) %>
+
+                    </ul>
+                </ul>
+
+            </div>
+
+            <div class="autojuhiload">
+                <h2 class="main-title">Autojuhiload</h2>
+                <ul class="autojuhiload-list">
+                    <!-- <li>B-kategooria</li> -->
+                    <!-- <ul id="autojuhiload"></ul> -->
+
+                    <% cv.cv_autojuhiload.forEach( autojuhiload => { %>
+                        <li><%= autojuhiload %></li>
+
+                    <% }) %>
+
+                </ul>
+
+            </div>
+
+            
+
+            <div class="Töökogemus">
+                <h2 class="main-title">Töökogemus</h2>
+                
+                <div class="Töökogemus-ettevõtted">
+                    <ul class="Töökogemus-list">
+                    <li>Ehituslihttööline EREK OÜ</li>
+                    <li>Puidutöötlemisseadmete operaator  XL CASES OÜ</li>
+                    <li>Puidutöötlemismasina seadistaja- operaator OK CASES OÜ</li>
+                </ul>
+                
+                </div>
+
+                <div class="Töökogemus-aeg">
+                    <ul class="Töökogemus-aeg-list">
+                    <li>2019 suvi</li>
+                    <li>2022 september - 2023 veebruar</li>
+                    <li>Alates 2023 aprill</li>
+                </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <footer>
+            <div class="minust">
+                <h2 class="main-title">Minust</h2>
+                <p>Olen 24-aastane kohusetundlik ja sõbralik noormees, kes on avatud uutele kogemustele ja väljakutsetele.</p>
+
+                <p>Rohkem kui kolm aastat olen töötanud vineeri valdkonnas, täpsemalt ettevõttes, mis valmistab transpordikaste (flight case). Sellel ametikohal olen igapäevaselt puutunud kokku nii käsitööga kui ka erinevate puidutöötlemisseadmetega nagu formaatsaag ja CNC freespink. Freespingil olen töötanud peamiselt operaatorina, kuid olen teinud ka lihtsamaid jooniseid.</p>
+
+                <p>Lisaks sellele olen terve oma nooruspõlve tegelenud korvpalliga ning kaitseväes olen läbinud ka nooremallohvitseri kursuse. Need kogemused on mulle õpetanud ajadistsipliini, reeglitest kinni pidamist, pingelistes olukordades toimetulemist, teistega arvestamist ja meeskonnas töötamist - omadused, mis on minu arvates igas eluvaldkonnas olulised</p>
+
+            </div>
+
+            <div class="copyright">
+                <span id="copyright">2026 &#169</span>
+            </div>
+
+        </footer>
+             
+        </Div>
+
+
+
+
+
+
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="profile.js"></script>
+
+</body>
+</html>

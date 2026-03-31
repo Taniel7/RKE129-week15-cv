@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #333333;
+    --primary-light: #FFFFFF;
+    --light-pink: #BD9595;
+    --accent-yellow: #AA873C;
+    --heading-font: "Playfair Display", serif;
+    --body-font: "Roboto", sans-serif;
+    --link-fonts: "Quicksand", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--primary-light);
+    font-family: var(--body-font);
+    color: var(--primary-color)
+}
+
+.container {
+    width: 50%;
+    margin: 0 auto;
+}
+
+header {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap:20px;
+    align-items:center;
+}
+
+header h1{
+    grid-column: 1/3;
+    grid-row: 1/2;
+    font-family: var(--heading-font);
+    color: var(--light-pink);
+    padding: 1rem 0;
+    font-weight: 800;
+    font-size: 2.6rem;
+}
+
+.image-container{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    display:flex;
+    justify-content:center;
+}
+
+.portrait-image img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.contact-actions{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    display: grid;
+    grid-template-columns: 40px auto;
+    grid-template-rows: repeat(3, auto);
+    row-gap: 20px;
+    align-items: center;
+}
+
+.contact-actions i {
+    color: var(--accent-yellow)
+}
+
+.contact-actions p {
+    font-weight: 600;
+}
+
+.main {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    padding: 1rem 0;
+    margin: 0;
+    row-gap: 20px;
+}
+
+.main-title {
+    font-size: 1.8rem;
+}
+
+.main-title {
+    color: var(--light-pink);
+}
+
+.haridus {
+    grid-column: 1/2;
+    grid-row: 1/3;
+}
+
+.keeled {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.autojuhiload {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.Töökogemus {
+    grid-column: 1/3;
+    grid-row: 3/4;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.Töökogemus-ettevõtted {
+    grid-column: 1/2;
+}
+
+.Töökogemus-aeg {
+   grid-column: 2/3;
+   text-align: right;
+}
+
+.haridus-list, .keeled-list, .autojuhiload-list  {
+    padding: 1rem;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 2;
+}
+
+.Töökogemus-list, .Töökogemus-aeg-list {
+    padding: 1rem;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 2;
+}
+
+.Töökogemus-aeg-list {
+    list-style: none;
+}
+
+hr {
+    width: 400px;
+    height: 4px;
+    border: none;
+    border-top: 4px solid var(--accent-yellow);
+    border-radius: 10px;
+    margin: 2rem auto;
+}
+
+.minust p {
+    margin: 1rem auto;
+    line-height: 1.5;
+    text-decoration: ju;
+}
+
+.copyright {
+    margin: 5rem auto;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        padding: 16px;
+    }
+    header {
+        grid-template-columns: 1fr; /* stack header */
+        grid-template-rows: repeat(3, auto); /* adjust rows for image & contact */
+        gap: 10px;
+        text-align: center;
+        justify-items: center;
+    }
+
+    .image-container, .contact-actions {
+        grid-column: 1/2; /* span full width */
+        grid-row: auto;
+    }
+
+    .main {
+        grid-template-columns: 1fr; /* stack main sections */
+    }
+
+    .haridus, .keeled, .autojuhiload, .Töökogemus {
+        grid-column: 1/2; /* full width for each section */
+        grid-row: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .Töökogemus {
+        grid-template-columns: 2fr 1fr; /* stack company + dates */
+        grid-template-rows: repeat(3, auto);
+    }
+
+}
